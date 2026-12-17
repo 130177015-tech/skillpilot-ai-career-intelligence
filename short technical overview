@@ -1,0 +1,124 @@
+# SKILLPILOT AI
+## Project Development Documentation
+
+**Tagline:** Discover your skills. Bridge the gaps. Build your future.
+
+**Developer:** Grace Evangelin  
+**Course:** Integrated M.Sc. Data Science  
+**Institution:** SASTRA Deemed University  
+**Project Duration:** 7-Day Individual Development Sprint  
+**Development Environment:** Windows | VS Code | Python
+
+---
+
+## 1. Project Overview
+
+SkillPilot AI is a proposed AI-powered career intelligence platform designed to help students and job seekers understand their existing skills, discover suitable career opportunities, identify skill gaps and create personalized learning roadmaps.
+
+## 2. Problem Statement
+
+Students and job seekers often struggle to identify the gap between their existing technical skills and the skills required for their target careers. They lack a structured and personalized approach to identifying missing competencies and planning their learning journey.
+
+## 3. Proposed Solution
+
+SkillPilot AI aims to analyze user skills, match them against job requirements, identify skill gaps and generate personalized learning roadmaps with project recommendations.
+
+## 4. Project Objectives
+
+- Intelligent skill profiling.
+- Job description matching.
+- Skill gap identification.
+- Personalized learning roadmaps.
+- Portfolio project recommendations.
+- Career growth tracking.
+
+## 5. Technology Stack
+
+- Python
+- Pandas and NumPy
+- Scikit-learn
+- Natural Language Processing
+- Streamlit
+- Plotly
+- SQL
+
+## 6. Daily Development Journal
+
+### DAY 1 – Project Foundation and Planning
+
+**Date:** __________
+
+**Objective:** Establish the project foundation and prepare the development environment.
+
+**Planned Tasks:**
+- Finalize the problem statement.
+- Define project objectives and MVP features.
+- Create a GitHub repository.
+- Set up the project folder structure.
+- Prepare a sample job-description dataset.
+- Configure the Python environment.
+- Create project documentation.
+
+**Tasks Completed:**
+
+(To be updated with actual progress.)
+
+**Implementation Details:**
+
+(To include code, folder structure, dataset preparation and architecture.)
+
+**Screenshots and Outputs:**
+
+(To insert screenshots of VS Code, GitHub and terminal outputs.)
+
+**Challenges Faced:**
+
+(To record errors and difficulties.)
+
+**Solutions:**
+
+(To document how the issues were resolved.)
+
+**Key Learnings:**
+
+(To record technical and practical learning.)
+
+**GitHub Updates:**
+
+(To add repository link and commit details.)
+
+**Day 1 Status:** Not yet documented as completed.
+
+---
+
+## 7. Development Timeline
+
+| Day | Planned Focus |
+|---|---|
+| Day 1 | Project foundation |
+| Day 2 | Intelligent skill profiling |
+| Day 3 | Career matching engine |
+| Day 4 | Skill-gap analysis and roadmap |
+| Day 5 | Interactive dashboard |
+| Day 6 | Testing and deployment |
+| Day 7 | Final launch and presentation |
+
+## 8. Testing and Evaluation
+
+(To document test cases, evaluation methods, results and limitations.)
+
+## 9. Final Outcome
+
+(To add final application screenshots, GitHub repository, deployment link and project results.)
+
+## 10. Future Enhancements
+
+(To document features planned beyond the initial sprint.)
+
+## 11. Conclusion
+
+(To summarize the development journey, technical knowledge gained, challenges overcome and future scope.)
+
+---
+
+**Note:** This document records the development journey. Planned features must be updated as completed only after they have actually been implemented and tested.
