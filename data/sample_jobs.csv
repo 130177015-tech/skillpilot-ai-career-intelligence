@@ -1,0 +1,9 @@
+
+job_id,job_role,company,location,required_skills,description
+J001,Data Scientist,DemoTech,Bengaluru,"Python;SQL;Machine Learning;Statistics;Pandas","Analyze data and build predictive machine learning models."
+J002,Data Analyst,DataWorks,Chennai,"Python;SQL;Excel;Power BI;Statistics","Analyze business data and create interactive dashboards."
+J003,Python Developer,CodeLabs,Remote,"Python;OOP;Git;APIs;SQL","Develop Python applications and integrate APIs."
+J004,ML Engineer,AIWorks,Bengaluru,"Python;Machine Learning;Deep Learning;TensorFlow;SQL","Develop and deploy machine learning solutions."
+J005,Data Engineer,CloudTech,Hyderabad,"Python;SQL;ETL;Spark;Cloud Computing","Build and maintain scalable data pipelines."
+J006,AI Engineer,FutureAI,Remote,"Python;NLP;Generative AI;Machine Learning;APIs","Develop AI-powered applications using language models."
+J007,Business Analyst,InsightHub,Chennai,"SQL;Excel;Power BI;Communication;Statistics","Interpret business requirements and deliver data-driven insights."
